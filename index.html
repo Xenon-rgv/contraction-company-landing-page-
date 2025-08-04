@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar fixed-top" id="navbar">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="logo.jpg" alt="Bootstrap" width="30" height="24" />
+        Smart_constructions
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+            Smart_constructions
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">
+                <i class="fa fa-home"></i> Home
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <i class="fa fa-user"></i> About
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <i class="fa fa-cogs"></i> Services
+              </a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                <i class="fa fa-briefcase"></i> Projects
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="#"><i class="fa fa-folder-open"></i> Projects</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                <i class="fa fa-file-alt"></i> Pages
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="#"><i class="fa fa-blog"></i> Blog</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#"><i class="fa fa-question-circle"></i> FAQS</a>
+                </li>
+
+                <li>
+                  <hr class="dropdown-divider" />
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#"><i class="fa fa-shopping-cart"></i> Shop</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <i class="fa fa-envelope"></i> Contact
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- hero section  -->
+  <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="hero-image.webp" class="hero-image d-block w-100" alt="hero image" />
+        <div class="hero-section mt-5">
+          <div class="container carousel-caption text-center mt-3">
+            <h1>We build Trust</h1>
+            <h1>We're Xtra Factory</h1>
+            <p>its what we are, its what we do</p>
+            <div class="d-flex p-0 gap-3 m-0 justify-content-center">
+              <a href="#" class="btn btn-primary rounded-0">Contact us</a>
+              <a href="#" class="btn btn-primary rounded-0"> See project </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- about section -->
+  <div class="container">
+    <div class="row">
+      <!-- first part  -->
+      <div class="col-12 col-md-6 col-lg-6">
+        <h3 class="text-center text-danger h3">ABOUT OUR COMPANY</h3>
+        <h1 class="text-center h1">
+          We Build Trust,<br />
+          We're Smart_constructions
+        </h1>
+        <p class="text-center word-p mb-5">
+          A factory, manufacturing plant or a production plant is an
+          industrial site, usually a complex consisting of several buildings
+          filled with machinery, where workers manufacture items or operate
+          machines which process each item into another.
+        </p>
+        <div class="row fs-5">
+          <div class="col-4 fs-5">
+            <i class="fa fa-star text-warning"></i> Best quality
+          </div>
+          <div class="col-4 fs-5">
+            <i class="fa fa-bolt text-warning"></i> Proexpress
+          </div>
+          <div class="col-4 fs-5">
+            <i class="fa fa-truck-fast text-warning"></i> Fast delivery
+          </div>
+        </div>
+        <div class="text-center mt-5">
+          <a href="#" class="btn btn-primary">About us</a>
+        </div>
+        <div>
+          <div class="form-floating">
+            <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2"
+              style="height: 100px"></textarea>
+            <label for="floatingTextarea2">Comments</label>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- second part wit img  -->
+      <div class="col-6 d-none d-lg-block" style="box-shadow: 0 0 15px yellow;">
+        <div class="parent">
+          <div class="div1"><img src="img.jpeg" alt="" style="box-shadow: 0 0 10px black;"/></div>
+          <div class="div3"><img src="img3.jpeg" alt="" style="box-shadow: 0 0 10px black;"/></div>
+          <div class="div2"><img src="img2.jpeg" alt="" style="box-shadow: 0 0 10px black;"/></div>
+          <div class="div3"><img src="img3.jpeg" alt="" style="box-shadow: 0 0 10px black;"/></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- card section -->
+
+  <div class="container justify-content-center theCards mx-auto">
+    <div class="col-12 mt-5 mb-5">
+      <h2 class="text-center text-white" style="font-family: Arial, Helvetica, sans-serif;">OUR SERVICES</h2>
+      <h3 class="text-center text-primary ">What we do </h3>
+      <h4 class="text-center">&</h4>
+      <h3 class="text-center text-primary">What we offer</h3>
+      <h5 class="text-center mb-3 text-tertiary">A factory, manufacturing plant and electronics</h5>
+      <div class="row row-cols-1 row-cols-md-2 g-4 ">
+
+        <div class="col">
+          <div class="card text-center">
+            <div class="card-body">
+              <h5 class="card-title ">
+                <i class="fa-solid fa-building fa-2xl mb-3" style="color: #090a0b;"></i>
+              </h5>
+              <h3>Building materials</h3>
+              <p class="card-text">Factory manufacturing plant or a indistrial plant is a factory</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card text-center">
+            <div class="card-body">
+              <h5 class="card-title">
+                <i class="fa-solid fa-people-group fa-2xl mb-3" style="color: #090a0b;"></i>
+              </h5>
+              <h3>Top specialists</h3>
+              <p class="card-text">Factory manufacturing plant or a indistrial plant is a factory</p>
+
+            </div>
+          </div>
+        </div>
+        <div class="col mb-3">
+          <div class="card text-center">
+            <div class="card-body">
+              <h5 class="card-title">
+                <i class="fa-solid fa-calendar-check fa-2xl mb-3" style="color: #090a0b;"></i>
+              </h5>
+              <h3>Accurate planning</h3>
+              <p class="card-text">Factory manufacturing plant or a indistrial plant is a factory</p>
+
+            </div>
+          </div>
+        </div>
+        <div class="col justify-content-center mb-3">
+          <div class="card text-center">
+            <div class="card-body">
+              <h5 class="card-title">
+                <i class="fa-solid fa-building-columns  fa-2xl" style="color: #090a0b;"> </i>
+              </h5>
+              <h3>Quality materials</h3>
+              <p class="card-text">factort manufacturing plant or a indistrial plant is a factory</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <!-- projext -->
+
+
+  <!-- services section -->
+  <div class="container mt-5">
+    <h3 class="text-center text-danger h3">OUR SERVICES</h3>
+    <h1 class="text-center h1">We Provide Best Services</h1>
+    <div class="row mt-5">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card">
+          <img src="project.jpeg" class="card-img-top" alt="service image">
+          <div class="card-body">
+            <h5 class="card-title">Aircraft jet engine</h5>
+            <p class="card-text">We offer top-notch construction services with a focus on quality
+              and efficiency. Our team is dedicated to delivering projects on time and within budget.</p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card">
+          <img src="project1.jpeg" class="card-img-top" alt="service image">
+          <div class="card-body">
+            <h5 class="card-title">Machinery industry </h5>
+            <p class="card-text">Our renovation services breathe new life into your spaces, enhancing
+              functionality and aesthetics. We specialize in both .
+            </p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6  col-lg-4">
+        <div class="card">
+          <img src="project2.jpeg" class="card-img-top" alt="service image">
+          <div class="card-body">
+            <h5 class="card-title">Machinery and gear</h5>
+            <p class="card-text">Our project management services ensure that your projects run smoothly from
+              start to finish. We handle everything from planning and budgeting to execution and delivery.
+            </p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 mt-3 col-lg-4">
+        <div class="card">
+          <img src="img3.jpeg" class="card-img-top" alt="service image">
+          <div class="card-body">
+            <h5 class="card-title">Safety and security</h5>
+            <p class="card-text">Our project management services ensure that your projects run smoothly from
+              start to finish. We handle everything from planning and budgeting to execution and delivery.
+            </p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 mt-3 col-lg-4">
+        <div class="card">
+          <img src="project4.jpeg" class="card-img-top" alt="service image">
+          <div class="card-body">
+            <h5 class="card-title">Petrochemical industry</h5>
+            <p class="card-text">Our project management services ensure that your projects run smoothly from
+              start to finish. We handle everything from planning and budgeting to execution and delivery.
+            </p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 mt-3 col-lg-4">
+        <div class="card">
+          <img src="project5.jpeg" class="card-img-top" alt="service image">
+          <div class="card-body">
+            <h5 class="card-title">Welding</h5>
+            <p class="card-text">Our project management services ensure that your projects run smoothly from
+              start to finish. We handle everything from planning and budgeting to execution and delivery.
+            </p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- review section  -->
+  <div class="container mt-5">
+    <h3 class="text-center text-danger h3">OUR REVIEWS</h3>
+    <h1 class="text-center h1">What Our Clients Say</h1>
+    <div class="row mt-5">
+      <div class="col-12 col-md-6 col-lg-4 mb-3">
+        <div class="card " id="review-card">
+          <img src="face1.jpeg"  class="card-img-top rounded-circle mx-auto d-block" style="width: 120px ; height: 120px;" alt="review image">
+          <div class="card-body text-center">
+            <h5 class="card-title">John Doe</h5>
+            <p class="card-text">"Smart_constructions exceeded our expectations with their exceptional service and
+              quality.
+              Their team was professional, and the project was completed on time. Highly recommend!"</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 mb-3">
+        <div class="card" id="review-card">
+          <img src="face2.jpeg" class="card-img-top rounded-circle mx-auto d-block" style="width: 120px ; height: 120px;" alt="review image">
+          <div class="card-body text-center">
+            <h5 class="card-title">Jane Smith</h5>
+            <p class="card-text">"I was impressed with the attention to detail and the quality of work provided by
+              Smart_constructions.
+              They transformed our space beautifully. I couldn't be happier with the results!"</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card" id="review-card">
+          <img src="face3.jpeg" class="card-img-top rounded-circle mx-auto d-block" style="width: 120px ; height: 120px;" alt="review image">
+          <div class="card-body text-center">
+            <h5 class="card-title">Michael Johnson</h5>
+            <p class="card-text">"Smart_constructions provided outstanding project management and execution.
+              Their team was responsive and attentive to our needs. The final result was beyond our expectations!"</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+  <!-- contact section -->
+  <div class="container mt-5 contact-section">
+    <h3 class="text-center text-danger h3">CONTACT US</h3>
+    <h1 class="text-center h1">Get in Touch</h1>
+    <div class="row mt-5">
+      <div class="col-12 col-md-6">
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter your name">
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email">
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="4" placeholder="Your message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+      <div class="col-12 col-md-6">
+        <h5>Contact Information</h5>
+        <p><i class="fa fa-map-marker-alt"></i> Address: 123 Main Street, City, Country</p>
+        <p><i class="fa fa-phone"></i> Phone: +123 456 7890</p>
+        <p><i class="fa fa-envelope"></i> Email: paul@gmail.com</p>
+        <p><i class="fa fa-clock"></i> Working Hours: Mon - Fri 9:00 AM - 6:00 PM</p>
+        <h5>Follow Us</h5>
+        <p>
+          <a href="#" class="text-decoration-none"><i class="fa fa-facebook"></i> Facebook</a><br />
+          <a href="#" class="text-decoration-none"><i class="fa fa-twitter"></i> Twitter</a><br />
+          <a href="#" class="text-decoration-none"><i class="fa fa-instagram"></i> Instagram</a><br />
+          <a href="#" class="text-decoration-none"><i class="fa fa-linkedin"></i> LinkedIn</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- footer -->
+  <footer class="bg-dark text-white mt-5 text-center p-4">
+    <div class="container">
+      <p class="mb-0">© 2023 Smart_constructions. All rights reserved.</p>
+      <p class="mb-0 fs-5">
+        Follow us on:
+        <a href="#" class="text-white"><i class="fa fa-facebook"></i>facebook</a>
+        <a href="#" class="text-white"><i class="fa fa-twitter"></i> twitter</a>
+        <a href="#" class="text-white"><i class="fa fa-instagram"></i> instagram</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous">
+  </script>
+</body>
+
+</html>
