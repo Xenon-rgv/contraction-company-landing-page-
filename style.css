@@ -47,50 +47,104 @@
 .navbar-toggler-icon {
     background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,214,0,1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important;
 }
-/* Center carousel caption vertically and align left */
-.carousel-caption {
-    top: 50%;
-    left: 5%;
-    right: auto;
-    bottom: auto;
-    transform: translateY(-25%);
-    text-align: left;
-    position: absolute;
-    font-size: xx-large;
+
+
+    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-.carousel-caption h1,
-.carousel-caption p {
-    color: #FFD600;
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.hero {
+    background-image: url('hero-image.webp'); 
+    background-size: cover;
+    background-position: center;
+    height: 100vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(230, 208, 19);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.6); 
+    padding: 40px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+h1 {
+    margin: 20px 0;
+    font-size: 2.5rem;
+    animation: fadeIn 1s ease forwards; 
+    opacity: 0;
+    
+}
+
+.button-container {
+    margin-top: 20px;
+}
+
+.button {
+    background-color: yellow;
+    color: black;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
     font-weight: bold;
-    text-shadow: 1px 1px 8px #000;
+    transition: background-color 0.3s, transform 0.3s;
+    margin: 10px; 
+    display: inline-block;
 }
 
-.carousel-caption h1 {
-    font-size: 2.8rem;
-    margin-bottom: 1rem;
+.button:hover {
+    background-color: darkorange; 
+    transform: translateY(-3px);
 }
 
-.carousel-caption p {
-    font-size: 1.4rem;
-    margin-bottom: 1.5rem;
+@keyframes fadeIn {
+    to {
+        opacity: 1; 
+    }
 }
 
-.carousel-caption .btn-primary {
-    background-color: #FFD600;
-    color: #000;
-    border: none;
-    font-weight: bold;
-    font-size: 1.1rem;
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem; 
+    }
+
+    .button {
+        padding: 12px 25px; 
+    }
 }
 
-.carousel-caption .btn-primary:hover {
-    background-color: #fff700;
-    color: #000;
-}
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem; 
+    }
 
-.hero-image{
-    height: 100vh;
-    object-fit: cover;
+    .button {
+        padding: 10px 20px; 
+    }
 }
 
 .parent {
@@ -158,4 +212,45 @@ textarea.textarea {
     color: #FFD600;
     padding: 20px 0;
     text-align: center;
+}
+
+
+
+/* new changes  */
+body{
+    
+    font-family: poppins, sans-serif;
+    line-height: 1.6 ;
+    color :#333;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+p{
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+.btn {
+    padding: 15px 30px;
+    font-size: 1rem;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+.cta-button :hover {
+    background-color: #ff4c4c;
+    transform: scale(1.05);
+    transition:0.3s ease;
 }
